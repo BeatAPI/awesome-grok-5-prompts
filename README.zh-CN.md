@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://beatapi.io/grok-4-7?utm_source=github&utm_medium=referral&utm_campaign=awesome-grok-5-prompts">
+  <a href="https://beatapi.io/grok-5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-grok-5-prompts">
     <img src="assets/cover.webp" width="100%" alt="Grok 5 概念图 — BeatAPI 原创概念渲染，非 Grok 5 输出" />
   </a>
 </p>
@@ -8,9 +8,7 @@
 
 正在评估 Grok 5 API（SpaceXSI 2026-12-31 公布的 1.8T Looped Transformer）的 3D 编程与智能体能力？Grok 5 仍处 Closed Beta（需审批），BeatAPI 没有 Grok 5 的端点或报价——可直接查阅下方 6 组未运行的 Inspired 练习、AA v5.1.1 与定价速查表、新增 14 条正文注明 Grok 5 的 X 原帖索引（另单列 `@mattyp` 视频帖），以及现网 `grok-4.7` 过渡参考。
 
-[Grok 4.7 API](https://beatapi.io/grok-4-7) · [提示词库](https://beatapi.io/prompts) · [文档](https://beatapi.io/docs) · [English](README.md)
-
-Grok 5 Prompt Gallery (Coming soon: `beatapi.io/grok-5-prompts`)
+[Grok 5 API](https://beatapi.io/grok-5-api) · [Grok 5 提示词画廊](https://beatapi.io/zh/grok-5-prompts) · [Grok 4.7 API](https://beatapi.io/grok-4-7) · [What is Grok 5](https://beatapi.io/blog/what-is-grok-5) · [English](README.md)
 
 ## 3D 与智能体提示词画廊（6 张原创插画 · 3×2）
 
@@ -61,26 +59,24 @@ Grok 5 Prompt Gallery (Coming soon: `beatapi.io/grok-5-prompts`)
 | Gemini 4 Neon xhigh | 59 | — |
 | Grok 4.7 xhigh | 34 | — |
 
-- **\*单任务均价与 token 单价口径不同：** `$2.98`（`Grok 5 high`，据 AA 成本帖）与 `$6.97`（`Grok 5 max`）为**加权平均美元/项 AA Intelligence Index 任务**，不是每百万 token 单价。两档同为 `60` 分，`high` 单任务成本低 **57%**；破折号（`—`）仅表示本表只列 Grok 5 两档成本，不暗示 AA 未发布其余 5 档。
+- **\*单任务均价与 API 报价口径不同：** `$2.98`（`Grok 5 high`，据 AA 成本帖）与 `$6.97`（`Grok 5 max`）为**加权平均美元/项 AA Intelligence Index 任务**，不是 API 报价或每百万 token 单价。两档同为 `60` 分，`high` 单任务成本低 **57%**；破折号（`—`）仅表示本表只列 Grok 5 两档成本，不暗示 AA 未发布其余 5 档。
 - **TeslaBench（独立于 AA）：** SpaceXSI（*Introducing Grok 5*，2026-12-31）披露 Grok 5 Beta `max` 在 **TeslaBench** 得 **85.3%**；该项为 Tesla/SpaceX 内部闭源工程任务，不可独立复现，独立于 AA 体系。
 - **Paper #5（历史 v1.0 口径）：** 预印本 v1.0（v2027.01.1）与 [grok-5-beta-routing-economics-benchmark](https://github.com/BeatAPI/grok-5-beta-routing-economics-benchmark) 复现 CSV 采用旧 `≤256K` / `≤200K` 门槛与缓存促销情景，勿直接用于现价测算；现行标准以下表 SpaceXSI Developer Docs 与 BeatAPI Chat 为准（预印本 DOI 见下方延伸阅读）。
 
-### 2. 定价与上下文对比：现网 `grok-4.7` vs Grok 5 Closed Beta
+### 2. 现网 `grok-4.7` 定价与 Grok 5 上下文 / 门槛口径
 
-计价单位：**美元 / 1M tokens（输入 / 缓存读取 / 输出）**。
-来源：`grok-4.7` 取自 BeatAPI 价格快照（148 组，`2027-01-01`）；Grok 5 Developer API 取自 **SpaceXSI Developer Docs**（*Grok 5 Beta*，核对日 `2027-01-01`，API 仅限获批企业团队）。
+现网 `grok-4.7` 计价单位：**美元 / 1M tokens（输入 / 缓存读取 / 输出）**。
+来源：`grok-4.7` 取自 BeatAPI 价格快照（148 组，`2027-01-01`）；Grok 5 门槛与上下文口径取自 **SpaceXSI Developer Docs**（*Grok 5 Beta*，核对日 `2027-01-01`，API 仅限获批企业团队）。
 
-| 模型与 Prompt 档位 | 刊例（输入/缓存读取/输出） | 50% Beta 促销 |
+| 模型与档位 | 输入 / 缓存读取 / 输出 | 状态 |
 | --- | --- | --- |
-| `grok-4.7`（`<200K`，现网） | $0.70 / $0.175 / $2.10 | — |
-| `grok-4.7`（`≥200K`，现网，整次） | $1.40 / $0.35 / $4.20 | — |
-| Grok 5 API（`<256K`，企业内测） | $2.00 / $0.20 / $6.00 | $1.00 / $0.10 / $3.00 |
-| Grok 5 API（`≥256K`，整次，企业内测） | $4.00 / $0.40 / $12.00 | $2.00 / $0.20 / $6.00 |
-| Grok 5（BeatAPI） | 未上架 | 无端点、无报价 |
+| `grok-4.7`（`<200K`） | $0.70 / $0.175 / $2.10 | BeatAPI 现网 |
+| `grok-4.7`（`≥200K`，整次） | $1.40 / $0.35 / $4.20 | BeatAPI 现网（整次 2x） |
+| Grok 5 Beta | 未上架 | Closed Beta · BeatAPI 无端点或报价 |
 
 - **`grok-4.7` 门槛（`<200K` 与 `≥200K`）：** 按 BeatAPI Chat 文档与产品 FAQ，现网 Grok 4.7 输入达到 `200,000` tokens（`≥200,000`）即整次请求全长档（产品页有一张表写作 "over"）。
-- **Grok 5 API 门槛（`<256K` 与 `≥256K`）：** 据 SpaceXSI Developer Docs（核对日 `2027-01-01`），Grok 5 Beta API **仅限获批企业团队**；输入达到 `256,000` tokens（`≥256,000`）时整次请求全长档，`576,000` 为输入输出合计上限。
-- **与 Grok Build / AA 的口径差异：** SpaceXSI *Introducing Grok 5*（`2026-12-31`）公布了 `$2.00 / $0.20 / $6.00` 标准刊例与 Beta 五折；**Grok Build 文档**（`2027-01-01` 核对，仅限 Build 促销用量：`≤256K` `$1.00 / $0.10 / $3.00`，`>256K` `$2.00 / $0.20 / $6.00`）与 **Artificial Analysis**（`2026-12-31`，`>256K` `$4.00 / $0.40 / $12.00`）均写作 `>256K`，在**恰好 256K 处与 API 门槛不同**，不适用作 API 计费门槛，Build 促销价也不等同于 API 刊例。
+- **Grok 5 API 门槛（`<256K` 与 `≥256K`）：** 据 SpaceXSI Developer Docs（核对日 `2027-01-01`），Grok 5 Beta API **仅限获批企业团队**；输入达到 `256,000` tokens（`≥256,000`）时整次请求全长档，`576,000` 为输入输出合计上限。本仓库不列 Grok 5 具体 API 报价、折扣或促销价。
+- **与 Grok Build / AA 的口径差异：** SpaceXSI *Introducing Grok 5*（`2026-12-31`）、**Grok Build 文档**（`2027-01-01` 核对，仅限 Build 促销用量、不等同于标准 API 刊例）与 **Artificial Analysis**（`2026-12-31`）所写门槛口径不同——Build 文档与 AA 均写作 `>256K`，在**恰好 256K 处与 Developer Docs（`<256K` / `≥256K`）不同**，不适用作 API 计费门槛。
 - **上下文窗口：** **Developer API**（SpaceXSI Developer Docs，`2027-01-01` 核对）：输入输出合计 **576,000** · **Grok Build**（SpaceXSI Docs，`2027-01-01` 核对）：常规 **256K** / 上限 **576K** · **Artificial Analysis**（`2026-12-31`）：**500K** · **路线图**：未来 **1M** 仅规划中，无发布日期。
 
 ## 现网 `grok-4.7` 过渡参考与迁移准备
@@ -90,7 +86,7 @@ Grok 5 Prompt Gallery (Coming soon: `beatapi.io/grok-5-prompts`)
 1. **发付费请求前先离线估算预算（`grok-4.7`，BeatAPI `2027-01-01` 快照）：**
    - `1,000` 未命中缓存输入 + `200` 输出 = `$0.00112`（其中 `400` 命中缓存输入则为 `$0.00091`）。
    - 按 FAQ 口径，达到 `≥200,000` prompt tokens 时整次请求三项翻倍至 `$1.40 / $0.35 / $4.20`（仅 20 万未缓存输入即需 `$0.28`）。
-2. **检视 `grok-4.7` 最小请求体：** BeatAPI 现网聊天接口为 `direct.beatapi.io` 上的 `POST /v1/chat/completions`。调用需配置 API Key 并会产生计费，认证方式、请求头与参数限制请按 [BeatAPI 文档](https://beatapi.io/docs) 配置。
+2. **检视 `grok-4.7` 最小请求体：** BeatAPI 现网聊天接口为 `direct.beatapi.io` 上的 `POST /v1/chat/completions`。调用需配置 API Key 并会产生计费，认证方式、请求头与参数限制请按 [Grok 4.7 API](https://beatapi.io/grok-4-7) 页面配置。
 
 ```json
 {
@@ -154,6 +150,6 @@ Grok 5 Prompt Gallery (Coming soon: `beatapi.io/grok-5-prompts`)
 - [@leploutos](https://x.com/leploutos/status/2138750715749421178) · 2026-12-31 UTC · **视觉任务对照** — 作者比较多个模型的视觉任务，拼图中混有不同模型的结果。
 - [@jon](https://x.com/jon/status/2138753220403212672) · 2026-12-31 UTC · **结构化数据处理** — 作者用叙述概括要求，未提供完整输入与运行设置。
 
-Grok 4.7 为前代模型。2026 年 12 月的定价文章介绍较早的产品。本预告不提供 Grok 5 接口或报价。
+Grok 4.7 为 BeatAPI 现网前代模型，BeatAPI 整理的 Grok 5 介绍文章见 [What is Grok 5](https://beatapi.io/blog/what-is-grok-5)。本预告不提供 BeatAPI 上的 Grok 5 接口或报价。
 
-[模型目录](https://beatapi.io/model) · [Grok 定价文章](https://beatapi.io/blog/grok-api-pricing) · [Contributing](CONTRIBUTING.md) · [Rights](RIGHTS.md) · [English](README.md)
+[Grok 5 API](https://beatapi.io/grok-5-api) · [Grok 5 提示词画廊](https://beatapi.io/zh/grok-5-prompts) · [What is Grok 5](https://beatapi.io/blog/what-is-grok-5) · [Contributing](CONTRIBUTING.md) · [Rights](RIGHTS.md) · [English](README.md)

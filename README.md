@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://beatapi.io/grok-4-7?utm_source=github&utm_medium=referral&utm_campaign=awesome-grok-5-prompts">
+  <a href="https://beatapi.io/grok-5-api?utm_source=github&utm_medium=referral&utm_campaign=awesome-grok-5-prompts">
     <img src="assets/cover.webp" width="100%" alt="Grok 5 concept art — BeatAPI original concept render, not Grok 5 output" />
   </a>
 </p>
@@ -8,9 +8,7 @@
 
 Evaluating Grok 5 API (SpaceXSI's 1.8T Looped Transformer, 2026-12-31) for 3D coding or agent builds? Grok 5 is in Closed Beta (approval required) and BeatAPI has no Grok 5 endpoint or quote—use the 6 untested Inspired exercises, AA v5.1.1 and pricing lookup tables, 14 newly added X posts naming Grok 5 (plus 1 separate `@mattyp` video entry), and live `grok-4.7` reference below.
 
-[Grok 4.7 API](https://beatapi.io/grok-4-7) · [Prompt Gallery](https://beatapi.io/prompts) · [Docs](https://beatapi.io/docs) · [中文](README.zh-CN.md)
-
-Grok 5 Prompt Gallery (Coming soon: `beatapi.io/grok-5-prompts`)
+[Grok 5 API](https://beatapi.io/grok-5-api) · [Grok 5 Prompt Gallery](https://beatapi.io/grok-5-prompts) · [Grok 4.7 API](https://beatapi.io/grok-4-7) · [What is Grok 5](https://beatapi.io/blog/what-is-grok-5) · [中文](README.zh-CN.md)
 
 ## 3D & Agent Prompt Gallery (6 Original Illustrations)
 
@@ -61,26 +59,24 @@ Source: Artificial Analysis (AA Intelligence Index v5.1.1, 2026-12-31 UTC). Seve
 | Gemini 4 Neon xhigh | 59 | — |
 | Grok 4.7 xhigh | 34 | — |
 
-- **\*Task cost vs. token price:** `$2.98` (`Grok 5 high`, per AA's cost post) and `$6.97` (`Grok 5 max`) are **weighted average USD per AA Intelligence Index task**, distinct from per-1M-token API rates. Both score `60`, with `high` 57% lower per task than `max`. Dashes (`—`) mean this table lists only the two Grok 5 tiers' task costs, not that AA omitted costs for other entries.
+- **\*Task cost vs. token price:** `$2.98` (`Grok 5 high`, per AA's cost post) and `$6.97` (`Grok 5 max`) are **weighted average USD per AA Intelligence Index task**, not an API quote or per-1M-token API price. Both score `60`, with `high` 57% lower per task than `max`. Dashes (`—`) mean this table lists only the two Grok 5 tiers' task costs, not that AA omitted costs for other entries.
 - **TeslaBench (separate from AA):** SpaceXSI (*Introducing Grok 5*, 2026-12-31) reports **85.3%** for Grok 5 Beta `max` on **TeslaBench**—internal, closed Tesla/SpaceX engineering tasks that are not independently reproducible and are separate from Artificial Analysis.
 - **Paper #5 (historical v1.0 scope):** Preprint v1.0 (v2027.01.1) and [grok-5-beta-routing-economics-benchmark](https://github.com/BeatAPI/grok-5-beta-routing-economics-benchmark) CSV use earlier `≤256K` / `≤200K` cutoffs and cache-promo scenarios—do not apply those old assumptions directly to current pricing; use SpaceXSI Developer Docs and BeatAPI Chat below (see Further Reading for the preprint DOI).
 
-### 2. Pricing & Context: Live `grok-4.7` vs. Grok 5 Closed Beta
+### 2. Live `grok-4.7` Pricing & Grok 5 Context / Thresholds
 
-Unit: **USD per 1M tokens (`Input / Cache Read / Output`)**.
-Sources: `grok-4.7` from BeatAPI pricing snapshot (148 groups, `2027-01-01`); Grok 5 Developer API from **SpaceXSI Developer Docs** (*Grok 5 Beta*, checked `2027-01-01`, restricted to approved enterprise teams).
+Unit for live `grok-4.7`: **USD per 1M tokens (`Input / Cache Read / Output`)**.
+Sources: `grok-4.7` from BeatAPI pricing snapshot (148 groups, `2027-01-01`); Grok 5 threshold and context specs from **SpaceXSI Developer Docs** (*Grok 5 Beta*, checked `2027-01-01`, restricted to approved enterprise teams).
 
-| Model & Prompt Tier | List (In / Cache / Out) | 50% Beta Promo |
+| Model & Tier | In / Cache / Out | Status |
 | --- | --- | --- |
-| `grok-4.7` (`<200K`, live) | $0.70 / $0.175 / $2.10 | — |
-| `grok-4.7` (`≥200K`, live, full req) | $1.40 / $0.35 / $4.20 | — |
-| Grok 5 API (`<256K`, enterprise) | $2.00 / $0.20 / $6.00 | $1.00 / $0.10 / $3.00 |
-| Grok 5 API (`≥256K`, full req, enterprise) | $4.00 / $0.40 / $12.00 | $2.00 / $0.20 / $6.00 |
-| Grok 5 on BeatAPI | Not listed | No endpoint or quote |
+| `grok-4.7` (`<200K`) | $0.70 / $0.175 / $2.10 | Live on BeatAPI |
+| `grok-4.7` (`≥200K`, full req) | $1.40 / $0.35 / $4.20 | Live on BeatAPI (2x full req) |
+| Grok 5 Beta | Not listed | Closed Beta · no BeatAPI endpoint or quote |
 
 - **`grok-4.7` threshold (`<200K` vs. `≥200K`):** Per BeatAPI Chat documentation and product FAQ, reaching `200,000` input tokens (`≥200,000`) shifts the entire request to the long tier (note: one product-page table writes "over").
-- **Grok 5 API threshold (`<256K` vs. `≥256K`):** Per SpaceXSI Developer Docs (checked `2027-01-01`), Grok 5 Beta API is available to **approved enterprise teams** only; once input reaches `256,000` tokens (`≥256,000`), the entire request is billed at the long tier, and `576,000` is the combined `input + output` cap.
-- **Boundary difference vs. Grok Build & AA:** SpaceXSI *Introducing Grok 5* (`2026-12-31`) announced the `$2.00 / $0.20 / $6.00` standard list and 50% beta discount. **Grok Build Docs** (checked `2027-01-01`, promotional Build usage only: `≤256K` `$1.00 / $0.10 / $3.00`, `>256K` `$2.00 / $0.20 / $6.00`) and **Artificial Analysis** (`2026-12-31`, `>256K` `$4.00 / $0.40 / $12.00`) both use `>256K`. Because `>256K` differs at **exactly 256K**, use Developer Docs (`<256K` / `≥256K`) for API thresholds, and keep Grok Build promotional rates separate from API list pricing.
+- **Grok 5 API threshold (`<256K` vs. `≥256K`):** Per SpaceXSI Developer Docs (checked `2027-01-01`), Grok 5 Beta API is restricted to **approved enterprise teams**; once input reaches `256,000` tokens (`≥256,000`), the entire request shifts to the long tier, and `576,000` is the combined `input + output` cap. This repository lists no Grok 5 API prices, discounts, or promotional quotes.
+- **Boundary difference vs. Grok Build & AA:** SpaceXSI *Introducing Grok 5* (`2026-12-31`), **Grok Build Docs** (checked `2027-01-01`, promotional Build usage rather than standard API list pricing), and **Artificial Analysis** (`2026-12-31`) do not share the API boundary wording: Build Docs and AA write `>256K`, which differs from Developer Docs (`<256K` / `≥256K`) at **exactly 256K**. Use Developer Docs for API thresholds and keep Build promotional usage separate from API list pricing.
 - **Context windows:** **Developer API** (SpaceXSI Developer Docs, checked `2027-01-01`): **576,000** total (`input + output`) · **Grok Build** (SpaceXSI Docs, checked `2027-01-01`): **256K** standard / **576K** max · **Artificial Analysis** (`2026-12-31`): **500K** reported · **Roadmap**: **1M** planned (no date).
 
 ## Prototyping Today on Live `grok-4.7` & Migration Prep
@@ -90,7 +86,7 @@ Sources: `grok-4.7` from BeatAPI pricing snapshot (148 groups, `2027-01-01`); Gr
 1. **Estimate cost offline before sending paid traffic (`grok-4.7`, BeatAPI `2027-01-01` snapshot):**
    - `1,000` uncached input + `200` output tokens = `$0.00112` (with `400` cached input tokens = `$0.00091`).
    - At `≥200,000` prompt tokens (per FAQ), all three rates double to `$1.40 / $0.35 / $4.20` across the entire request (`200,000` uncached input tokens alone = `$0.28`).
-2. **Inspect the minimal JSON payload for `grok-4.7`:** BeatAPI's live chat route uses `POST /v1/chat/completions` on host `direct.beatapi.io`. Requests require an API key and incur usage charges—configure authentication, headers, and output limits by following [BeatAPI Docs](https://beatapi.io/docs).
+2. **Inspect the minimal JSON payload for `grok-4.7`:** BeatAPI's live chat route uses `POST /v1/chat/completions` on host `direct.beatapi.io`. Requests require an API key and incur usage charges—configure authentication, headers, and output limits via the [Grok 4.7 API](https://beatapi.io/grok-4-7) page.
 
 ```json
 {
@@ -154,6 +150,6 @@ These **14 newly added** X posts explicitly name Grok 5 in their body text (3 de
 - [@leploutos](https://x.com/leploutos/status/2138750715749421178) · 2026-12-31 UTC · **Visual task comparison** — The author compares several models on visual tasks. The shared grids contain mixed outputs.
 - [@jon](https://x.com/jon/status/2138753220403212672) · 2026-12-31 UTC · **Structured data workflow** — The author describes the instruction in prose. The complete input and run settings are unavailable.
 
-Grok 4.7 is the previous model. The December 2026 pricing article covers earlier products. This preview offers no Grok 5 endpoint or quote.
+Grok 4.7 is the live previous model on BeatAPI. For a BeatAPI overview of Grok 5, see [What is Grok 5](https://beatapi.io/blog/what-is-grok-5). This preview offers no Grok 5 endpoint or quote on BeatAPI.
 
-[Model catalog](https://beatapi.io/model) · [Grok pricing guide](https://beatapi.io/blog/grok-api-pricing) · [Contributing](CONTRIBUTING.md) · [Rights](RIGHTS.md) · [中文](README.zh-CN.md)
+[Grok 5 API](https://beatapi.io/grok-5-api) · [Grok 5 Prompt Gallery](https://beatapi.io/grok-5-prompts) · [What is Grok 5](https://beatapi.io/blog/what-is-grok-5) · [Contributing](CONTRIBUTING.md) · [Rights](RIGHTS.md) · [中文](README.zh-CN.md)
