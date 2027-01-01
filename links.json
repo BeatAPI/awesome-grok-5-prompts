@@ -1,0 +1,33 @@
+[
+  {
+    "key": "previous",
+    "url": "https://beatapi.io/grok-4-7",
+    "en": "Grok 4.7 API",
+    "zh": "Grok 4.7 API"
+  },
+  {
+    "key": "gallery",
+    "url": "https://beatapi.io/prompts",
+    "pending": "beatapi.io/grok-5-prompts",
+    "en": "Prompt Gallery",
+    "zh": "提示词库"
+  },
+  {
+    "key": "catalog",
+    "url": "https://beatapi.io/model",
+    "en": "Model catalog",
+    "zh": "模型目录"
+  },
+  {
+    "key": "pricing",
+    "url": "https://beatapi.io/blog/grok-api-pricing",
+    "en": "Grok pricing guide",
+    "zh": "Grok 定价文章"
+  },
+  {
+    "key": "docs",
+    "url": "https://beatapi.io/docs",
+    "en": "Docs",
+    "zh": "文档"
+  }
+]
